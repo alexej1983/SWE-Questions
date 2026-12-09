@@ -98,14 +98,41 @@ https://alexej1983.github.io/SWE-Questions/admin/
 1. Open the admin URL, click **Sign in with GitHub**, approve.
 2. Pick a topic on the left. The full question list loads.
 3. **Add / Edit / Delete** questions — changes are local until you publish.
-4. Click **Publish changes**. Each modified topic file is committed, then the
-   manifest is committed last (so clients never see a version bump pointing at
-   data that isn't yet uploaded).
+4. Click **Publish changes**. Each modified topic file is committed, then
+   `categories.json` (if changed), then the manifest last (so clients never
+   see a version bump pointing at data that isn't yet uploaded).
+
+### Adding a new category
+
+Click **+ Add category** (bottom of the sidebar). Give it a lowercase,
+dash-safe topic ID (this becomes `<id>.json` — can't be changed later), a
+name, an emoji icon, and optionally a tagline/color. This creates an empty
+topic shell selected in the sidebar — use **+ Add question** to add at least
+one question, then **Publish changes**. Publishing a brand-new category:
+
+- creates `<id>.json` (no existing file to overwrite),
+- adds/updates `categories.json` with its metadata,
+- adds the topic to `manifest.json` at version `1`.
+
+The quiz app picks it up automatically on its next sync — no app update
+needed. You can't publish a new category with zero questions (the app
+treats an empty topic as not worth showing).
+
+### Editing an existing category
+
+Click **Edit category** (next to the topic title) to change its name, icon,
+tagline, or color. This only touches `categories.json` — editing metadata
+alone does **not** bump the topic's question-file version, since the app
+fetches `categories.json` independently every sync.
 
 ## Notes & caveats
 
 - **Question IDs** are assigned as `max(existingIds) + 1`. They're stable
   within a topic file.
+- **categories.json** is a flat `{ topicId: { name, icon, tagline, color } }`
+  map, separate from the per-topic question files. If it doesn't exist yet
+  in the repo, the admin starts from an empty map and creates it on first
+  publish.
 - **Token storage**: `localStorage`. To sign out fully on a shared machine,
   click "Sign out" (clears the token) — or revoke the app from
   GitHub → Settings → Applications.

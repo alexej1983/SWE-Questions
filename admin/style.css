@@ -114,6 +114,7 @@ main {
   border-radius: 6px;
   cursor: pointer;
   font-size: 14px;
+  gap: 8px;
 }
 .topic-item:hover {
   background: var(--bg);
@@ -126,10 +127,37 @@ main {
   content: " •";
   color: var(--warn);
 }
+.topic-item.new .topic-version {
+  color: var(--success);
+}
+.topic-info {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.topic-icon {
+  font-size: 14px;
+  flex-shrink: 0;
+}
+.topic-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 .topic-version {
   font-size: 11px;
   color: var(--muted);
   font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+.sidebar-footer {
+  padding: 8px;
+  border-top: 1px solid var(--border);
+}
+.btn.full {
+  width: 100%;
 }
 
 /* Content */
@@ -387,6 +415,25 @@ form textarea {
 }
 .row .grow {
   flex: 1;
+}
+.color-row {
+  display: flex;
+  gap: 8px;
+}
+.color-row input[type="color"] {
+  width: 44px;
+  padding: 2px;
+  flex-shrink: 0;
+}
+.color-row input[type="text"] {
+  flex: 1;
+}
+.field-hint {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  text-transform: none;
+  letter-spacing: normal;
 }
 
 /* Device flow */

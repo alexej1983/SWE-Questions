@@ -27,6 +27,9 @@
           <span id="manifest-version" class="pill"></span>
         </div>
         <ul id="topic-list" class="topic-list"></ul>
+        <div class="sidebar-footer">
+          <button id="add-category-btn" class="btn ghost full">+ Add category</button>
+        </div>
       </aside>
 
       <section class="content">
@@ -34,8 +37,10 @@
           <div>
             <h1 id="topic-title">Select a topic</h1>
             <p id="topic-meta" class="muted"></p>
+            <p id="topic-tagline" class="muted"></p>
           </div>
           <div class="content-actions">
+            <button id="edit-category-btn" class="btn ghost" disabled>Edit category</button>
             <button id="add-question-btn" class="btn ghost" disabled>+ Add question</button>
             <button id="publish-btn" class="btn primary" disabled>Publish changes</button>
           </div>
@@ -126,6 +131,48 @@
           </label>
           <div class="modal-actions">
             <button type="button" id="question-cancel-btn" class="btn ghost">Cancel</button>
+            <button type="submit" class="btn primary">Save</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Category editor modal -->
+    <div id="category-modal" class="modal hidden">
+      <div class="modal-card">
+        <h2 id="category-modal-title">Edit category</h2>
+        <form id="category-form">
+          <label id="category-id-row">
+            <span>Topic ID</span>
+            <input name="topicId" type="text" pattern="[a-z0-9-]+" placeholder="e.g. idrott" />
+            <small class="field-hint muted"
+              >Lowercase letters, numbers, dashes. Becomes the filename
+              (&lt;id&gt;.json) — can't be changed later.</small
+            >
+          </label>
+          <label>
+            <span>Name</span>
+            <input name="name" type="text" required placeholder="e.g. Idrott" />
+          </label>
+          <div class="row">
+            <label>
+              <span>Icon (emoji)</span>
+              <input name="icon" type="text" required placeholder="⚽" maxlength="4" />
+            </label>
+            <label class="grow">
+              <span>Color</span>
+              <div class="color-row">
+                <input name="colorPicker" type="color" />
+                <input name="color" type="text" placeholder="#0C5C3D" pattern="#?[0-9A-Fa-f]{6}" />
+              </div>
+            </label>
+          </div>
+          <label>
+            <span>Tagline</span>
+            <input name="tagline" type="text" placeholder="e.g. Fotboll, ishockey och svenska idrottshjältar" />
+          </label>
+          <div class="modal-actions">
+            <button type="button" id="category-cancel-btn" class="btn ghost">Cancel</button>
             <button type="submit" class="btn primary">Save</button>
           </div>
         </form>

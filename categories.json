@@ -1,0 +1,44 @@
+{
+  "historia": {
+    "name": "Historia",
+    "icon": "🏰",
+    "tagline": "Från vikingar till stormaktstid",
+    "color": "#795548"
+  },
+  "geografi": {
+    "name": "Geografi",
+    "icon": "🗺️",
+    "tagline": "Landskap, städer och natur",
+    "color": "#2E7D32"
+  },
+  "kultur": {
+    "name": "Kultur",
+    "icon": "🎭",
+    "tagline": "Konst, musik, film och litteratur",
+    "color": "#6A1B9A"
+  },
+  "mat": {
+    "name": "Mat",
+    "icon": "🍽️",
+    "tagline": "Svensk matkultur och delikatesser",
+    "color": "#E65100"
+  },
+  "traditioner": {
+    "name": "Traditioner",
+    "icon": "🎄",
+    "tagline": "Högtider och svenska seder",
+    "color": "#C62828"
+  },
+  "sprak": {
+    "name": "Språk",
+    "icon": "💬",
+    "tagline": "Svenska språket och uttryck",
+    "color": "#1565C0"
+  },
+  "politik": {
+    "name": "Politik",
+    "icon": "🏛️",
+    "tagline": "Riksdag, regering och samhälle",
+    "color": "#37474F"
+  }
+}

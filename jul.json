@@ -108,7 +108,7 @@
     "question": "Vad heter den sjuarmade ljusstaken som ställs i fönstret under julen?",
     "options": [
       "Sjuarmad ljusstake / adventsljusstake",
-      "Adventsljusstake",
+      "Julkulor",
       "Julgranen",
       "Menorah"
     ],
@@ -121,7 +121,7 @@
     "question": "Vilken bulle bakas traditionellt till Lucia den 13 december?",
     "options": [
       "Semla",
-      "Lussebulle (lussebulle med saffran)",
+      "Lussebulle",
       "Kanelbulle",
       "Chokladbulle"
     ],
@@ -378,7 +378,7 @@
   },
   {
     "id": 30,
-    "question": "Gävlebocken – en jättelik julbock av halm – har sedan 1966 blivit känd för vad?",
+    "question": "Gävlebocken – en jättelik julbock – har sedan 1966 blivit känd för vad?",
     "options": [
       "Att den ofta bränns ner, trots säkerhetsåtgärder",
       "Att den vinner designpriser",

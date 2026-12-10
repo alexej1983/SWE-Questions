@@ -50,5 +50,421 @@
     "correctIndex": 2,
     "explanation": "I Sverige började vi dricka julmust i början av 1900-talet – drycken togs fram omkring 1910 som ett alkoholfritt alternativ till öl, och fick namnet julmust på 1920- och 1930-talet.",
     "difficulty": "easy"
+  },
+  {
+    "id": 5,
+    "question": "Vad gömmer man traditionellt i julgröten?",
+    "options": [
+      "En mandel",
+      "Ett mynt",
+      "En ring",
+      "En nöt"
+    ],
+    "correctIndex": 0,
+    "explanation": "I julgröten göms traditionellt en skalad mandel.",
+    "difficulty": "easy"
+  },
+  {
+    "id": 6,
+    "question": "Den som hittar mandeln i gröten sägs få vad?",
+    "options": [
+      "Lycka hela året",
+      "En extra julklapp",
+      "Gifta sig inom ett år",
+      "Bestämma nästa års julmeny"
+    ],
+    "correctIndex": 2,
+    "explanation": "Enligt traditionen ska den som hittar mandeln gifta sig inom ett år.",
+    "difficulty": "easy"
+  },
+  {
+    "id": 7,
+    "question": "Vilken typ av fisk äts ofta vid julbordet?",
+    "options": [
+      "Lax",
+      "Torsk",
+      "Makrill",
+      "Sill"
+    ],
+    "correctIndex": 3,
+    "explanation": "Inlagd sill i olika varianter är en självklarhet på det svenska julbordet.",
+    "difficulty": "easy"
+  },
+  {
+    "id": 8,
+    "question": "Hur många ljus tänds på adventsljusstaken den första advent?",
+    "options": [
+      "Alla fyra",
+      "Tre",
+      "Två",
+      "Ett"
+    ],
+    "correctIndex": 3,
+    "explanation": "Första advent tänds ett ljus, sedan ett till för varje advent fram till jul.",
+    "difficulty": "easy"
+  },
+  {
+    "id": 9,
+    "question": "Vad heter den sjuarmade ljusstaken som ställs i fönstret under julen?",
+    "options": [
+      "Sjuarmad ljusstake / adventsljusstake",
+      "Adventsljusstake",
+      "Julgranen",
+      "Menorah"
+    ],
+    "correctIndex": 0,
+    "explanation": "Den sjuarmade ljusstaken, som i vardagligt tal ofta kallas adventsljusstake, ställs i fönstret under advent och jul.",
+    "difficulty": "easy"
+  },
+  {
+    "id": 10,
+    "question": "Vilken bulle bakas traditionellt till Lucia den 13 december?",
+    "options": [
+      "Semla",
+      "Lussebulle (lussebulle med saffran)",
+      "Kanelbulle",
+      "Chokladbulle"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lussebullar, eller lussekatter, bakas med saffran och äts kring Lucia den 13 december.",
+    "difficulty": "easy"
+  },
+  {
+    "id": 11,
+    "question": "Vad heter traditionen med rimgåtor som läses upp när julklapparna delas ut?",
+    "options": [
+      "Julquiz",
+      "Rim och ramsor",
+      "Julklappsrim",
+      "Julspelet"
+    ],
+    "correctIndex": 2,
+    "explanation": "Julklappsrim är korta rim på paketen som ger en ledtråd om innehållet och läses upp innan klappen öppnas.",
+    "difficulty": "easy"
+  },
+  {
+    "id": 12,
+    "question": "Vilken är Sveriges äldsta julmarknad som hålls i Gamla Stan i Stockholm?",
+    "options": [
+      "Stortorgets julmarknad",
+      "Skansens julmarknad",
+      "Drottningholms julmarknad",
+      "Liseberg Jul"
+    ],
+    "correctIndex": 0,
+    "explanation": "Julmarknaden på Stortorget har hållits sedan 1837 och räknas som Sveriges äldsta.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 13,
+    "question": "Janssons frestelse är en klassisk julbordsrätt. Vilken huvudingrediens gör den unik?",
+    "options": [
+      "Räkor",
+      "Kaviar",
+      "Sardiner",
+      "Ansjovis"
+    ],
+    "correctIndex": 3,
+    "explanation": "Janssons frestelse görs på potatis, lök, grädde och ansjovis (kryddinlagd skarpsill) – det är ansjovisen som ger den sin karaktär.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 14,
+    "question": "Vilken ort ligger den svenska jultomtens “officiella” hem närmast?",
+    "options": [
+      "Rovaniemi",
+      "Jokkmokk",
+      "Mora",
+      "Kiruna"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tomteland i Gesunda, strax utanför Mora i Dalarna, marknadsförs som jultomtens hem i Sverige.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 15,
+    "question": "Vad är glögg och hur serveras det?",
+    "options": [
+      "Ett varmt kryddat vin med russin och mandel",
+      "Ett kallt fruktvin med is",
+      "En varm chokladdryck",
+      "En kall öl med julkryddor"
+    ],
+    "correctIndex": 0,
+    "explanation": "Glögg är ett varmt kryddat vin som serveras i små koppar med russin och skållad mandel.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 16,
+    "question": "Lussekatter bakas traditionellt till Lucia. Vilken krydda ger dem gul färg?",
+    "options": [
+      "Gurkmeja",
+      "Saffran",
+      "Kardemumma",
+      "Kanel"
+    ],
+    "correctIndex": 1,
+    "explanation": "Det är saffran som ger lussekatterna deras gula färg.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 17,
+    "question": "Vilken SVT-julkalender anses vara en av de mest klassiska genom tiderna?",
+    "options": [
+      "Sunes jul",
+      "Karl-Bertil Jonssons julafton",
+      "Tjuvarnas jul",
+      "Mysteriet på Greveholm"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mysteriet på Greveholm sändes 1996 och brukar räknas till de mest älskade julkalendrarna.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 18,
+    "question": "Vad handlar den animerade kortfilmen “Karl-Bertil Jonssons julafton” om?",
+    "options": [
+      "En pojke som räddar julgranen",
+      "En tomte som tappar bort julklapparna",
+      "En pojke som tar från de rika och ger till de fattiga",
+      "En familj som firar jul utomlands"
+    ],
+    "correctIndex": 2,
+    "explanation": "Karl-Bertil extrajobbar på posten på julafton och delar ut de rikas julklappar till de fattiga – i Robin Hoods anda.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 19,
+    "question": "Vad kallas traditionellt den 23 december?",
+    "options": [
+      "Lilla julafton",
+      "Julens udd",
+      "Dan före dansen",
+      "Lucias natt"
+    ],
+    "correctIndex": 0,
+    "explanation": "Den 23 december, dagen före julafton, kallas lilla julafton.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 20,
+    "question": "Vilken julskinka är mest traditionell på det svenska julbordet?",
+    "options": [
+      "Rimmad oxbringa",
+      "Lammstek",
+      "Fläskkarré",
+      "Kokt julskinka med senap och ströbröd"
+    ],
+    "correctIndex": 3,
+    "explanation": "Den kokta julskinkan griljeras med senap och ströbröd och är julbordets mittpunkt.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 21,
+    "question": "Vad kallas den person som tänder ljuset i SVT på julafton?",
+    "options": [
+      "Julaftonsshowen",
+      "Julvärden",
+      "Julkonserten",
+      "Julspecialen"
+    ],
+    "correctIndex": 1,
+    "explanation": "Julvärden leder SVT:s julaftonssändning och tänder traditionsenligt ett ljus innan Kalle Anka.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 22,
+    "question": "Vilket material är Gävlebocken gjord av?",
+    "options": [
+      "Metall",
+      "Papier-mâché",
+      "Halm",
+      "Trä"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gävlebocken byggs av halm och har rests i Gävle varje advent sedan 1966.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 23,
+    "question": "Vilken psalm sjungs traditionellt på julottan tidigt på juldagsmorgonen?",
+    "options": [
+      "Var hälsad sköna morgonstund",
+      "O store Gud",
+      "Stilla natt",
+      "Nu tändas tusen juleljus"
+    ],
+    "correctIndex": 0,
+    "explanation": "Var hälsad, sköna morgonstund inleder traditionellt julottan i Svenska kyrkan.",
+    "difficulty": "hard"
+  },
+  {
+    "id": 24,
+    "question": "Vem skrev den populära julpsalmen 'Nu tändas tusen juleljus'?",
+    "options": [
+      "Carl Boberg",
+      "Lina Sandell",
+      "Johan Olof Wallin",
+      "Emmy Köhler"
+    ],
+    "correctIndex": 3,
+    "explanation": "Emmy Köhler skrev Nu tändas tusen juleljus 1898.",
+    "difficulty": "hard"
+  },
+  {
+    "id": 25,
+    "question": "Julbordsstrukturen har rötter i vilken historisk tradition?",
+    "options": [
+      "Medeltida brännvinsbordet",
+      "1700-talets smörgåsbord och brännvinsbord",
+      "1900-talets folkhemsidé",
+      "Vikingatida blotet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Julbordet växte fram ur 1700-talets brännvinsbord med sup och smårätter, som sedan utvecklades till smörgåsbordet.",
+    "difficulty": "hard"
+  },
+  {
+    "id": 26,
+    "question": "Den svenska jultomten som vi känner honom idag formades starkt av en illustration av vilken konstnär?",
+    "options": [
+      "Carl Larsson",
+      "John Bauer",
+      "Jenny Nyström",
+      "Elsa Beskow"
+    ],
+    "correctIndex": 2,
+    "explanation": "Jenny Nyströms julkort och illustrationer från slutet av 1800-talet skapade bilden av den vänliga tomten med röd luva.",
+    "difficulty": "hard"
+  },
+  {
+    "id": 27,
+    "question": "Vad var 'julbocken' ursprungligen i svensk folktradition?",
+    "options": [
+      "En figur som delade ut julklappar och skrämde barnen",
+      "En julklapp gjord av halm",
+      "En kyrksymbol för Kristus",
+      "En julmat gjord av getost"
+    ],
+    "correctIndex": 0,
+    "explanation": "Förr var det julbocken som kom med julklapparna – en ofta skrämmande figur, innan jultomten tog över rollen.",
+    "difficulty": "hard"
+  },
+  {
+    "id": 28,
+    "question": "Luciafirandet den 13 december kan kopplas till den gamla kalendern. Varför just den 13:e?",
+    "options": [
+      "Det var kungens födelsedag",
+      "Lucia var ett svenskt helgon",
+      "Det var den kallaste dagen",
+      "Den 13 december var vintersolståndet i den gamla julianska kalendern"
+    ],
+    "correctIndex": 3,
+    "explanation": "Enligt den julianska kalendern inföll vintersolståndet, årets längsta natt, kring den 13 december.",
+    "difficulty": "hard"
+  },
+  {
+    "id": 29,
+    "question": "Stjärngossarna i Luciatåget bär spetsiga hattar med stjärnor. Vad representerar de historiskt?",
+    "options": [
+      "Vikingahjälmar",
+      "De tre vise männen (de heliga tre konungarna)",
+      "Nordliga stjärnbilder",
+      "Medeltidens narrar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Stjärngossarna kommer från de gamla stjärnspelen, där de tre vise männen följde stjärnan till Betlehem.",
+    "difficulty": "hard"
+  },
+  {
+    "id": 30,
+    "question": "Gävlebocken – en jättelik julbock av halm – har sedan 1966 blivit känd för vad?",
+    "options": [
+      "Att den ofta bränns ner, trots säkerhetsåtgärder",
+      "Att den vinner designpriser",
+      "Att den flyttas runt i staden",
+      "Att den byggs av skolbarn"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gävlebocken brann redan första året 1966 och har sedan dess bränts ner många gånger trots vakter och brandskydd.",
+    "difficulty": "hard"
+  },
+  {
+    "id": 31,
+    "question": "Vilken svensk poet skrev dikten 'Tomten' om gårdstomten som undrar 'Finns de eller finns de inte'?",
+    "options": [
+      "August Strindberg",
+      "Erik Axel Karlfeldt",
+      "Viktor Rydberg",
+      "Gustaf Fröding"
+    ],
+    "correctIndex": 2,
+    "explanation": "Viktor Rydberg skrev dikten Tomten 1881, om gårdstomten som grubblar över livets gåtor en vinternatt.",
+    "difficulty": "hard"
+  },
+  {
+    "id": 32,
+    "question": "När blev det vanligt med skaldjursbrickor på julbordet?",
+    "options": [
+      "Under medeltiden",
+      "Under stormaktstiden",
+      "Under 1960-70-talen",
+      "Under andra världskriget"
+    ],
+    "correctIndex": 2,
+    "explanation": "Skaldjur blev ett vanligt inslag på julbordet under 1960- och 70-talen, i takt med ökat välstånd.",
+    "difficulty": "hard"
+  },
+  {
+    "id": 33,
+    "question": "Under vilken period spreds traditionen med julgran i svenska hem på allvar?",
+    "options": [
+      "1600-talet",
+      "Sent 1700-tal/tidigt 1800-tal, via tyska influenser",
+      "1920-talet",
+      "Vikingatiden"
+    ],
+    "correctIndex": 1,
+    "explanation": "Julgranen kom till Sverige från Tyskland, först i överklassens hem, och spreds sedan under 1800-talet.",
+    "difficulty": "hard"
+  },
+  {
+    "id": 34,
+    "question": "Vad är Gävlebocken ursprungligen kopplad till?",
+    "options": [
+      "Julens mattraditioner",
+      "Kristen symbolik för lammet",
+      "Rysk påsktradition",
+      "Fornnordisk fruktbarhetskult och midvinterblotet, kopplad till Tor och hans bockar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Julbocken går tillbaka på fornnordiska midvintertraditioner, där bocken ofta kopplas till Tor och hans bockar.",
+    "difficulty": "hard"
+  },
+  {
+    "id": 35,
+    "question": "Varifrån kommer ordet 'jul' etymologiskt?",
+    "options": [
+      "Från det fornnordiska 'jól', ett midvinterblot",
+      "Från latinska 'jubilare'",
+      "Från tyska 'Weihnachten'",
+      "Från engelska 'yule'"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ordet jul kommer från fornnordiskans jól, namnet på en midvinterhögtid.",
+    "difficulty": "hard"
+  },
+  {
+    "id": 36,
+    "question": "Vem har varit julvärd flest gånger i SVT?",
+    "options": [
+      "Lennart Hyland",
+      "Arne Weise",
+      "Marianne Mörck",
+      "Bengt Feldreich"
+    ],
+    "correctIndex": 1,
+    "explanation": "Arne Weise ledde SVT:s julafton nästan varje år 1972–2002 – fler gånger än någon annan julvärd.",
+    "difficulty": "hard"
   }
 ]

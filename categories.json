@@ -40,5 +40,11 @@
     "icon": "🏛️",
     "tagline": "Riksdag, regering och samhälle",
     "color": "#37474F"
+  },
+  "jul": {
+    "name": "Jul i Sverige",
+    "icon": "🎅",
+    "tagline": "Hohoho frågor om jul och julfirande",
+    "color": "#ff0000"
   }
 }

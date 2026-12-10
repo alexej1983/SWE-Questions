@@ -11,5 +11,18 @@
     "correctIndex": 1,
     "explanation": "I Sverige är traditionen att man firar jul den 24 december, julafton.",
     "difficulty": "easy"
+  },
+  {
+    "id": 2,
+    "question": "Vilken Disney-film visas traditionellt kl 15:00 på julafton i svensk tv?",
+    "options": [
+      "Lejonkungen",
+      "Frost",
+      "Askungen",
+      "Kalle Anka och hans vänner önskar God Jul"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kalle Anka började visas på tv i Sverige på julafton 1960",
+    "difficulty": "easy"
   }
 ]

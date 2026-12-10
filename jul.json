@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "question": "Vilken dag firar de flesta svenskar jul?",
+    "options": [
+      "25 december (juldagen)",
+      "24 december (julafton)",
+      "23 december",
+      "26 december"
+    ],
+    "correctIndex": 1,
+    "explanation": "I Sverige är traditionen att man firar jul den 24 december, julafton.",
+    "difficulty": "easy"
+  }
+]

@@ -3,8 +3,8 @@
     "id": 1,
     "question": "Vilken dag firar de flesta svenskar jul?",
     "options": [
-      "25 december (juldagen)",
-      "24 december (julafton)",
+      "25 december",
+      "24 december",
       "23 december",
       "26 december"
     ],
@@ -211,7 +211,7 @@
     "id": 17,
     "question": "Vilken SVT-julkalender anses vara en av de mest klassiska genom tiderna?",
     "options": [
-      "Sunes jul",
+      "Bamses jul",
       "Karl-Bertil Jonssons julafton",
       "Tjuvarnas jul",
       "Mysteriet på Greveholm"
@@ -420,7 +420,7 @@
     "question": "Under vilken period spreds traditionen med julgran i svenska hem på allvar?",
     "options": [
       "1600-talet",
-      "Sent 1700-tal/tidigt 1800-tal, via tyska influenser",
+      "Sent 1700-tal",
       "1920-talet",
       "Vikingatiden"
     ],
@@ -445,7 +445,7 @@
     "id": 35,
     "question": "Varifrån kommer ordet 'jul' etymologiskt?",
     "options": [
-      "Från det fornnordiska 'jól', ett midvinterblot",
+      "Från det fornnordiska 'jól'",
       "Från latinska 'jubilare'",
       "Från tyska 'Weihnachten'",
       "Från engelska 'yule'"

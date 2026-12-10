@@ -24,5 +24,31 @@
     "correctIndex": 3,
     "explanation": "Kalle Anka började visas på tv i Sverige på julafton 1960",
     "difficulty": "easy"
+  },
+  {
+    "id": 3,
+    "question": "Vad kallas traditionen att doppa bröd i köttbuljong på julafton?",
+    "options": [
+      "Julbaket",
+      "Dopp i grytan",
+      "Brödbadet",
+      "Söndagsdoppet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dopp i grytan är en svensk jultradition där man doppar bröd i varmt spad från kokt julskinka",
+    "difficulty": "easy"
+  },
+  {
+    "id": 4,
+    "question": "Vilken dryck är mest förknippad med svensk jul?",
+    "options": [
+      "Öl",
+      "Champagne",
+      "Julmust",
+      "Varm choklad"
+    ],
+    "correctIndex": 2,
+    "explanation": "I Sverige började vi dricka julmust i början av 1900-talet – drycken togs fram omkring 1910 som ett alkoholfritt alternativ till öl, och fick namnet julmust på 1920- och 1930-talet.",
+    "difficulty": "easy"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "version": "13",
+  "version": "14",
   "topics": {
     "historia": "10",
     "geografi": "7",
@@ -8,6 +8,6 @@
     "traditioner": "9",
     "sprak": "9",
     "politik": "6",
-    "jul": "2"
+    "jul": "3"
   }
 }
